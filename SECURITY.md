@@ -13,6 +13,7 @@ since it contains student information. If you discover a security vulnerability,
    - Steps to reproduce the issue
    - Potential impact on student data or website functionality
    - Suggested fix (if you have one)
+1. Redact credentials and personal data before attaching diagnostic files.
 1. Email the IT Club faculty advisor at techsupport@mergingtonhigh.example.edu and inform them you have made a report. **Do not** include any vulnerability details.
 
 ## Response Timeline
