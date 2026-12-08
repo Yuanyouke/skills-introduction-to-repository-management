@@ -47,7 +47,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the IT Club faculty advisor. All complaints will be reviewed and
-investigated promptly and fairly.
+investigated promptly and fairly. Please avoid posting sensitive student or personal information in public issues.
 
 Project maintainers who do not follow or enforce the Code of Conduct in good faith may
 face temporary or permanent repercussions as determined by the school administration.
